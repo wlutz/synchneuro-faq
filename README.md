@@ -28,5 +28,17 @@ Hosted on **GitHub Pages** (`wlutz/synchneuro-faq`, served from `main` / root):
 3. Sanity-check images render (raw `<img>`, not `&lt;img`) and the page opens; then commit &amp;
    push. Pages redeploys automatically.
 
+Two generator rules that bite when pasting from a Google Doc export:
+
+- A **standalone bold line is a new collapsible question**, not emphasis inside an answer. A bold
+  lead-in such as "**Android users can try the following:**" splits the answer in two; write it as a
+  plain sentence instead (the warning glyph callout is the one bold line that stays in the body).
+- Markdown backslash escapes (`\>`, `1\.`, `\)`) are removed before HTML escaping (2026-12-08);
+  before that every "Settings \> Apps" path kept its backslash on the live page.
+
+Comparing a revised document against the current source: the Google Docs `.md` export may contain
+the FAQ twice (an older partial copy below the current one) and embeds images as base64; strip the
+image data, split at the second top-level title, and diff per `###` question.
+
 The `search.html` page aggregates every sensor's Q&amp;A so the app's single search field can
 search across all sensors at once.
