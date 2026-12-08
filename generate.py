@@ -59,6 +59,12 @@ def strip_bold(s):
 
 def inline(text, images):
     """Escape, then apply a minimal inline-markdown subset -> HTML."""
+    # Markdown backslash escapes first. Google Docs' markdown export writes "Settings \> Apps",
+    # "1\." and "\)" and this used to leave the backslash in the page text: every Stelo settings
+    # path read "Settings \> Apps \> Stelo" on the live page (45 places, found 2026-12-08 while
+    # adding a question). Only punctuation is unescaped, so a backslash before a letter or digit
+    # (which markdown would also leave alone) is untouched.
+    text = re.sub(r"\\([^A-Za-z0-9\s])", r"\1", text)
     text = html.escape(text, quote=False)
     # images: ![][imageN] -> <img>. Done AFTER escaping (the ref has no chars escaping
     # touches); doing it before would escape the <img> tag itself and render it as text.

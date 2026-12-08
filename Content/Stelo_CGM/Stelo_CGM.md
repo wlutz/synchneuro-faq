@@ -141,6 +141,32 @@ Pairing normally takes less than 5 minutes. If it is taking longer, try the foll
 
 This can happen after inserting a new biosensor or after a connectivity interruption. Try the steps under “The Stelo app is not pairing with my biosensor.”
 
+### **I’ve tried the steps above and my Stelo biosensor still won’t pair or connect. What else can I try?**
+
+If the pairing, “Searching for sensor,” or “Signal Loss” steps have not worked, Stelo support recommends trying the following in order:
+
+1. Turn Bluetooth off in your phone’s settings, wait a few seconds, then turn it back on.
+
+2. Remove old biosensors from your phone’s Bluetooth list. Look for devices starting with “DXCM” and forget or unpair any you are no longer wearing (see “How do I remove old Stelo biosensors from my phone’s Bluetooth list?”).
+
+3. Uninstall the Stelo app, then reinstall it from the App Store or Google Play. Sign back in and pair your biosensor again using the pairing code on the side of the applicator.
+
+After reinstalling, check that Stelo is still connected to Apple Health (iPhone) or Health Connect (Android), since reinstalling can reset this connection.
+
+If your biosensor still won’t connect, Android users can try the following:
+
+* Go to Settings \> Apps \> Stelo \> Storage
+
+* Tap Clear data, then Clear cache.
+
+* Uninstall the Stelo app.
+
+* Reinstall it from Google Play and sign back in.
+
+* Then pair your biosensor again using the pairing code on the side of the applicator.
+
+If neither of these methods work, please submit a sensor issue report in the need help section of the SynchNeuro app.
+
 ### **Why is the CGM not paired to the SynchNeuro App on my iPhone?**
 
 Connection status for all sensors appears at the top of the SynchNeuro App dashboard. If the CGM shows as disconnected, first check that the Stelo app is paired to the CGM sensor. This should have been completed during study onboarding. 
